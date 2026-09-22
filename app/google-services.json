@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "958572854834",
+    "project_id": "finfam-fdad3",
+    "storage_bucket": "finfam-fdad3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958572854834:android:0f319a192d4eabf514c62b",
+        "android_client_info": {
+          "package_name": "com.example.finfam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnV30JjBgqBrLcYM1J5ImnNVs_sYFesFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958572854834:android:16cfaab5bb05256c14c62b",
+        "android_client_info": {
+          "package_name": "com.example.fundmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnV30JjBgqBrLcYM1J5ImnNVs_sYFesFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

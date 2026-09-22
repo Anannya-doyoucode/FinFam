@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary - Warm Taupe / Muted Brown -->
+    <color name="primary">#6D5443</color>
+    <color name="primary_dark">#4B382A</color>
+    <color name="primary_light">#EAE3DC</color>
+    <color name="primary_variant">#8D6E57</color>
+    
+    <!-- Backgrounds -->
+    <color name="background">#FAF8F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F4EFEA</color>
+    <color name="surface_hover">#EDE7DF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#6E6862</color>
+    <color name="text_hint">#A59F98</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Financial Colors -->
+    <color name="income_green">#2E7D32</color>
+    <color name="income_green_light">#E8F5E9</color>
+    <color name="expense_red">#C62828</color>
+    <color name="expense_red_light">#FFEBEE</color>
+
+    <!-- Accents & Borders -->
+    <color name="border_subtle">#E5E0D8</color>
+    <color name="divider">#ECE7DF</color>
+    <color name="progress_track">#EAE5DC</color>
+    <color name="gold_accent">#B8860B</color>
+
+    <!-- Basics -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
