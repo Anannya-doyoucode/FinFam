@@ -514,13 +514,12 @@ class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME
         return null
     }
 
-    // Update savings goal
+    // Edit only goal details. The caller may have loaded the goal before a deposit.
     fun updateSavingsGoal(goal: SavingsGoal): Boolean {
         val db = writableDatabase
         val values = ContentValues().apply {
             put(COL_GOAL_NAME, goal.name.trim())
             put(COL_GOAL_TARGET_AMOUNT, goal.targetAmount)
-            put(COL_GOAL_SAVED_AMOUNT, goal.savedAmount)
             put(COL_GOAL_DEADLINE, goal.deadline?.trim())
         }
         val affected = db.update(

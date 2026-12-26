@@ -63,6 +63,12 @@ class HomeFragment : Fragment() {
         loadDashboardData()
     }
 
+    override fun onHiddenChanged(hidden: Boolean) {
+        super.onHiddenChanged(hidden)
+        // Switching tabs uses hide/show, so the fragment can stay resumed.
+        if (!hidden && isResumed) loadSavingsGoals()
+    }
+
     private fun setupRecyclerViews() {
         // Recent transactions adapter
         transactionAdapter = TransactionAdapter(emptyList()) { transaction ->
@@ -153,6 +159,12 @@ class HomeFragment : Fragment() {
         }
 
         // 4. Savings Goals
+        loadSavingsGoals()
+    }
+
+    private fun loadSavingsGoals() {
+        if (userId <= 0) return
+
         val savingsGoals = dbHelper.getSavingsGoals(userId)
         if (savingsGoals.isEmpty()) {
             binding.layoutEmptySavings.visibility = View.VISIBLE
