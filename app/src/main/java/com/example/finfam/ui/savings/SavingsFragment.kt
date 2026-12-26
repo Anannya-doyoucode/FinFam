@@ -54,6 +54,12 @@ class SavingsFragment : Fragment() {
         loadSavingsGoals()
     }
 
+    override fun onHiddenChanged(hidden: Boolean) {
+        super.onHiddenChanged(hidden)
+        // Switching tabs uses hide/show, so the fragment can stay resumed.
+        if (!hidden && isResumed) loadSavingsGoals()
+    }
+
     private fun setupRecyclerView() {
         savingsGoalAdapter = SavingsGoalAdapter(
             goals = emptyList(),
