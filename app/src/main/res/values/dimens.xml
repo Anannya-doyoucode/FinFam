@@ -6,6 +6,7 @@
     <dimen name="spacing_lg">24dp</dimen>
     <dimen name="spacing_xl">32dp</dimen>
     
+    <dimen name="tab_header_padding_top">12dp</dimen>
     <dimen name="card_corner_radius">16dp</dimen>
     <dimen name="card_elevation">0dp</dimen>
     <dimen name="button_corner_radius">12dp</dimen>
