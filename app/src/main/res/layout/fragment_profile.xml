@@ -11,13 +11,14 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="20dp">
+        android:paddingHorizontal="20dp"
+        android:paddingTop="@dimen/tab_header_padding_top"
+        android:paddingBottom="20dp">
 
         <!-- Top Header -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
             android:text="@string/profile_title"
             android:textColor="@color/text_primary"
             android:textSize="26sp"

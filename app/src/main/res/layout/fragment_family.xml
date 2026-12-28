@@ -17,7 +17,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:paddingHorizontal="20dp"
-            android:paddingTop="24dp"
+            android:paddingTop="@dimen/tab_header_padding_top"
             android:paddingBottom="12dp">
 
             <TextView
